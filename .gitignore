@@ -1,0 +1,19 @@
+# OS artifacts
+.DS_Store
+Thumbs.db
+desktop.ini
+._*
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# User wiki data — uncomment if you clone this repo directly into your skills folder
+# and don't want to accidentally commit your personal wiki content:
+# */raw/
+# */wiki/
+# */SCHEMA.md
+# */assets/
